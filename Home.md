@@ -1,1 +1,1 @@
-Wiki [here](http://wiki.webmcr.com/)
+Wiki [here](http://wiki.webmcr.ru/)
